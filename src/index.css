@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+
+@keyframes marquee {
+    0% {
+        transform: translateX(0%);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.animate-marquee {
+    animation: marquee 40s linear infinite;
+}
+
+html,
+body {
+    background-color: black;
+    color: #FFD700;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+@keyframes fade-in {
+    0% {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in {
+    animation: fade-in 1s ease forwards;
+}
+
+.animate-slide-in-left {
+    animation: fade-in 1s ease forwards;
+    transform: translateX(-20px);
+}
